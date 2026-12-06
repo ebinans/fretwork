@@ -24,7 +24,7 @@
     "browserify": "^17.0.1",
     "eslint": "^9.35.0",
     "exorcist": "^2.0.0",
-    "terser": "^5.44.0",
+    "terser": "^5.51.3",
     "tsify": "^5.0.4",
     "typescript": "^5.9.2"
   }
